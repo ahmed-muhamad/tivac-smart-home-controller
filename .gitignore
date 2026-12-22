@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+
+# Editors and assistants
+.idea/
+*.iml
+.vscode/
+.claude/
+CLAUDE.md
+.cursor/
+.cursorrules
+.aider*
+.continue/
+.github/copilot-*
+.windsurfrules
+
+# IAR Embedded Workbench build output and per-user state
+Debug/
+Release/
+settings/
+BrowseInfo/
+*.dep
+*.o
+*.out
+*.map
+*.sim
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+*.log
